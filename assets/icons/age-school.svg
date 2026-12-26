@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">Школьники</title>
+  <g fill="none" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#073d54"><path d="M19.5 13V11a4.5 4.5 0 0 1 9 0v2M10.5 25v-1a11 11 0 0 1 11-11h5a11 11 0 0 1 11 11v13a4 4 0 0 1-4 4h-19a4 4 0 0 1-4-4V25Z"/></g>
+    <g stroke="#007683"><path d="M10.5 26.5h27m-18 7.1h9a2.5 2.5 0 0 1 2.5 2.5v4.4h-14v-4.4a2.5 2.5 0 0 1 2.5-2.5zm9-7v3"/></g>
+  </g>
+</svg>

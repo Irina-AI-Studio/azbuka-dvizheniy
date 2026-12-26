@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">Подростки</title>
+  <g fill="none" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#073d54"><circle cx="27.8" cy="10.8" r="4.8"/><path d="M26.8 18.2 23.8 29.7l-5.4 6.6-5.3 3.6H9.7"/></g>
+    <g stroke="#007683"><path d="M26.8 18.2l4.9 6.2 5.1.4m-10-6.6-5.7 6.2-5-.6m7.7 5.9 6.8 3.1 4.7 7.1h4.5"/></g>
+  </g>
+</svg>

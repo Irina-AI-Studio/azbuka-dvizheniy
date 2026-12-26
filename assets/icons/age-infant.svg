@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">Младенцы</title>
+  <g fill="none" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#073d54"><circle cx="24" cy="15" r="7"/><path d="M17 20.8c-4 2.3-5.9 6.2-4.6 10.5a14 14 0 0 0 11.6 10 14 14 0 0 0 11.6-10c1.3-4.3-.6-8.2-4.6-10.5"/></g>
+    <g stroke="#007683"><path d="M23.5 8.1c2.2 1.2 2.6 3 .8 4.3m-11.6 18c5.7-.1 11.7-3 16-7.5m-8.4 5.5 12.5 5"/></g>
+  </g>
+</svg>

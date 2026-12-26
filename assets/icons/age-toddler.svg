@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">Дошкольники</title>
+  <g fill="none" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#073d54"><circle cx="17" cy="13.5" r="5.5"/><path d="M7.5 39v-5a9.5 9.5 0 0 1 14.9-7.8l3.1 2.2M14 39v-6"/></g>
+    <g stroke="#007683"><path d="M28 31.5h12a2 2 0 0 1 2 2v5.7H26v-5.7a2 2 0 0 1 2-2zm.6-4.5 5.4-6.6 5.4 6.6z"/></g>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 27 284 59" preserveAspectRatio="none" role="img" aria-labelledby="title">
+  <title id="title">Плавная линия движения</title>
+  <defs>
+    <linearGradient id="flow" x1="29" y1="79" x2="282" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#073d54"/>
+      <stop offset=".58" stop-color="#047790"/>
+      <stop offset="1" stop-color="#007683"/>
+    </linearGradient>
+    <linearGradient id="lift" x1="33" y1="66" x2="262" y2="33" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#047790"/>
+      <stop offset="1" stop-color="#19b5bd"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#flow)" d="M18 69C52 77 78 74 112 58C145 42 165 33 192 36C217 38 229 52 254 52C277 52 292 41 302 28C296 47 278 58 254 59C227 60 215 45 192 43C169 41 147 49 116 65C76 84 49 86 18 69Z"/>
+</svg>
